@@ -2,6 +2,8 @@
 
 I'm a 3rd-year Computer Science student in Bengaluru. I like taking a machine learning idea apart until I understand every step, then building it back up myself.
 
+My portfolio, with every project explained and its real results: **[hemanthm.dev](https://hemanthm.dev)**
+
 Right now I'm an AI/ML intern at [AgenticEd Academy](https://agenticedacademy.com), where I'm writing the **Retrieval-Augmented Generation (RAG) course**: the outline, the lessons, and the interactive animations that explain how RAG works.
 
 ### What I've built
