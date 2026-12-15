@@ -18,9 +18,9 @@ Listens to a phone call in Hinglish or English and warns you, while you're still
 A ResNet-18 written from scratch in PyTorch that names 82 diseases across 18 crops, with a separate classifier for each crop. Before trusting the score, I found that 1,397 of the 9,550 test pictures were copies of training pictures, removed them and tested again.
 Accuracy **91.16%** on the 8,153 clean pictures.
 
-**[Jet engine life prediction with KNN](https://github.com/HemanthM2006/knn-cmapss-fd002-rul)**
-Predicts how many cycles an aircraft engine has left, using NASA's C-MAPSS FD002 sensor data. I validated with `GroupKFold` by engine, so the model is always tested on engines it has never seen, then tuned 40 configurations with `GridSearchCV`.
-Test MAE **20.84 cycles**, and about 10 cycles for engines close to failure.
+**[Jet engine life prediction with RNN, GRU and LSTM](https://github.com/HemanthM2006/nasa-cmapss-fd002-rul-lstm-gru)**
+Reads the last 30 cycles of an aircraft engine's sensors and estimates how many cycles it has left, using NASA's C-MAPSS FD002 data. I trained a plain RNN, a GRU and an LSTM in PyTorch with the same settings, split by engine so every test engine is one the model has never seen.
+The LSTM won: **16.69 RMSE** and **12.55 MAE** on 259 test engines, capped at 125. My earlier [KNN model](https://github.com/HemanthM2006/knn-cmapss-fd002-rul), scored the same way, came within half a cycle: 17.12.
 
 Also: a [character-level RNN that invents names](https://github.com/HemanthM2006/character-level-rnn-name-generator), a [Fashion-MNIST classifier](https://github.com/HemanthM2006/fashion-mnist-classifier-pytorch) (86.57%) and [my first neural network](https://github.com/HemanthM2006/mnist-digit-recognition-pytorch) (97.79% on MNIST). Everything, with how it works: [hemanthm.dev/projects](https://hemanthm.dev/projects/)
 
