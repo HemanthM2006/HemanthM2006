@@ -4,29 +4,30 @@ I'm a 3rd-year Computer Science student in Bengaluru. I like taking a machine le
 
 My portfolio, with every project explained and its real results: **[hemanthm.dev](https://hemanthm.dev)**
 
-Right now I'm an AI/ML intern at [AgenticEd Academy](https://agenticedacademy.com), where I'm writing the **Retrieval-Augmented Generation (RAG) course**: the outline, the lessons, and the interactive animations that explain how RAG works.
+Right now I'm an AI/ML intern at [AgenticEd Academy](https://agenticedacademy.com), writing their **LLM Fundamentals course**. I started on their [RAG course](https://github.com/AgenticEdOrg/AgenticEd/pull/14), then built interactive labs on how LLMs work. In one of them, I made splitting 2,000 characters of Japanese into tokens go from about 4 seconds to 30 milliseconds.
+
+I'm open to ML and AI internships and jobs: on-site or hybrid in Bengaluru, remote from anywhere else.
 
 ### What I've built
 
-**[RAG course for AgenticEd Academy](https://github.com/AgenticEdOrg/AgenticEd/pull/14)**
-A 10-module course outline, Lesson 1, and a step-by-step animation of the RAG pipeline. The animation is a plain-JavaScript web component: no libraries, Shadow DOM so it can't clash with the site, and a separate layout for phones.
+**[Scam Call Guard](https://github.com/HemanthM2006/fraud-detection-pipeline)**
+Listens to a phone call in Hinglish or English and warns you, while you're still talking, if the caller is trying to scam you. Team project: I trained the autoencoder, XLM-RoBERTa, HingRoBERTa and turn-level models, wrote the rule-based system, and connected the GPT-OSS API as a second opinion.
+**97%** of scam calls caught in testing, with **5.6%** of normal calls flagged by mistake. Trained and tested on synthetic calls, not recordings of real people.
 
-**[Predicting jet engine failure with KNN](https://github.com/HemanthM2006/knn-cmapss-fd002-rul)**
+**[Plant Disease Detector](https://github.com/HemanthM2006/crop-aware-resnet18-plant-disease)**
+A ResNet-18 written from scratch in PyTorch that names 82 diseases across 18 crops, with a separate classifier for each crop. Before trusting the score, I found that 1,397 of the 9,550 test pictures were copies of training pictures, removed them and tested again.
+Accuracy **91.16%** on the 8,153 clean pictures.
+
+**[Jet engine life prediction with KNN](https://github.com/HemanthM2006/knn-cmapss-fd002-rul)**
 Predicts how many cycles an aircraft engine has left, using NASA's C-MAPSS FD002 sensor data. I validated with `GroupKFold` by engine, so the model is always tested on engines it has never seen, then tuned 40 configurations with `GridSearchCV`.
-Test MAE **20.84 cycles**, RMSE **28.71**, R² **0.71**.
+Test MAE **20.84 cycles**, and about 10 cycles for engines close to failure.
 
-**[Fashion-MNIST classifier in PyTorch](https://github.com/HemanthM2006/fashion-mnist-classifier-pytorch)**
-A feedforward network (256, 128 and 64 hidden units) written from scratch in PyTorch, with error analysis of which clothing items it confuses.
-Test accuracy **86.6%**.
-
-**[Handwritten digit recognition in PyTorch](https://github.com/HemanthM2006/mnist-digit-recognition-pytorch)**
-My first neural network, built step by step to understand forward passes, backpropagation and optimisers.
-Test accuracy **about 97%**.
+Also: a [character-level RNN that invents names](https://github.com/HemanthM2006/character-level-rnn-name-generator), a [Fashion-MNIST classifier](https://github.com/HemanthM2006/fashion-mnist-classifier-pytorch) (86.57%) and [my first neural network](https://github.com/HemanthM2006/mnist-digit-recognition-pytorch) (97.79% on MNIST). Everything, with how it works: [hemanthm.dev/projects](https://hemanthm.dev/projects/)
 
 ### What I'm working on
 
-- More lessons for the RAG course: chunking next, then vector retrieval
-- Getting better at evaluating retrieval, not just building it
+- The LLM Fundamentals course at AgenticEd
+- Writing short [notes](https://hemanthm.dev/notes/) on what my projects got wrong and what the numbers really mean
 - Data structures and algorithms on [LeetCode](https://leetcode.com/HemanthM06/)
 
 ### Tools I use
